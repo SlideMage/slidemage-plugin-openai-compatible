@@ -17,3 +17,10 @@ NEW: Two slides about the plugin in the SlideMage manual, and SlideMage's curren
 - How to set up a server, its key and its models.
 - SlideMage 1.3 and later adds them to the manual while the plugin is installed; older SlideMage installs the plugin without them.
 - The plugin states the SlideMage it needs as ">=1.0", in the current numbering, instead of ">=9.1" from the numbering before SlideMage v0.11.0; SlideMage from v1.0.1 on would read that old form as SlideMage 9.1 and turn the plugin off.
+
+v0.9.2 (2026-12-07, manual slides rewritten): The plugin's slides in the SlideMage manual say what it is for and how to use it.
+
+NEW: Three slides about the plugin in the SlideMage manual, in place of two.
+- What the plugin is for, what the provider bills and what leaves your computer.
+- Connecting a server and its key once.
+- Choosing a model per task, which models are offered, and working with them.

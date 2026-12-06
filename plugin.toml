@@ -1,6 +1,6 @@
 id = "openai-compatible"
 name = "OpenAI-compatible"
-version = "0.9.1"
+version = "0.9.2"
 api_version = 1
 requires_slidemage = ">=1.0"
 summary = "OpenAI, Mistral, OpenRouter, LM Studio or any other OpenAI-compatible server: your key, your model."
@@ -12,4 +12,5 @@ network = ["The OpenAI-compatible server you choose"]
 # The plugin's slides in the SlideMage manual (manual/, SlideMage 1.3 and later): its id block, then the slides in deck order.
 manual_block = "3d"
 manual_slides = ["3da-EN-OpenAI-Compatible-Servers",
-                 "3db-EN-OpenAI-Compatible-Setup"]
+                 "3db-EN-OpenAI-Compatible-Setup",
+                 "3dc-EN-OpenAI-Compatible-Using"]

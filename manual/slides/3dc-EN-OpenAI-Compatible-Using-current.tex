@@ -1,0 +1,36 @@
+%% Included in decks: slidemage-manual
+%%
+
+% OpenAI-compatible plugin, manual slide 3 of 3 (2026-12-07): using the models: choosing one per task, which models
+% are offered, everyday use.
+\setSlideVersion{1-0-0+}
+\begin{standardframe}{Working with OpenAI-compatible models}
+	\small
+	\begin{columns}[T,onlytextwidth]
+		\begin{column}{0.49\linewidth}
+			\shrinklists{1}
+			\textbf{Choosing models}
+			\begin{enumerate}
+				\item Switch the AI to \emph{Cloud}
+				\item \emph{AI setup} (the {\footnotesize$\blacktriangledown$} beside the AI switch): pick a model of
+				      the server for each task: \emph{Chat}, \emph{Image descriptions}, \emph{Translation},
+				      \emph{Fixes, notes, transcripts}
+				\item The choice holds for every project on this computer
+			\end{enumerate}
+			\textbf{Which models are offered}: the chat lists only models that can use tools, image descriptions
+			only models that read images; a model the server does not list goes under \emph{Extra model IDs}
+		\end{column}
+		\begin{column}{0.47\linewidth}
+			\shrinklists{1}
+			\textbf{Then, as with any AI in SlideMage}
+			\begin{itemize}
+				\item The assistant's label names the model and the server, e.g., \SMCode{gpt-5 $\cdot$ OpenAI}
+				\item The chat reads and edits your slides within its scope; task buttons and image descriptions
+				      run on the model chosen for them
+				\item OpenRouter's \SMCode{openrouter/auto} picks a model per request
+			\end{itemize}
+			\textbf{Tip}: a small, cheap model is often enough for translations and fixes; keep a strong one for
+			the chat
+		\end{column}
+	\end{columns}
+\end{standardframe}

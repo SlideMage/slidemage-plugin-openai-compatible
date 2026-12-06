@@ -1,39 +1,34 @@
 %% Included in decks: slidemage-manual
 %%
 
-% OpenAI-compatible plugin, manual slide 1 of 2 (2026-12-06): what the plugin adds, which servers, what leaves the
-% computer. Synced into a project's manual (Part C, "Your plugins") while the plugin is installed.
+% OpenAI-compatible plugin, manual slide 1 of 3 (2026-12-07): what the plugin is for, which servers, what it costs
+% and what leaves the computer. Synced into a project's manual (Part C, "Your plugins") while the plugin is installed.
 \setSlideVersion{1-0-0+}
-\begin{standardframe}{OpenAI-compatible: your server, your key}
+\begin{standardframe}{OpenAI-compatible: the AI provider of your choice}
 	\small
-	The \emph{OpenAI-compatible} plugin runs SlideMage's AI features on OpenAI, Mistral, OpenRouter, LM Studio or
-	any other server that speaks OpenAI's chat interface, with your own key and model.
+	With the \emph{OpenAI-compatible} plugin, SlideMage's AI features (the chat, image descriptions, translations
+	and fixes) run on a model of almost any provider, with your own account.
 	\par\medskip
 	\begin{columns}[T,onlytextwidth]
 		\begin{column}{0.49\linewidth}
 			\shrinklists{1}
-			\textbf{What it adds}
+			\textbf{What it is for}
 			\begin{itemize}
-				\item Your server's models for chat, image descriptions, translation and fixes
-				\item \emph{Settings} $\rightarrow$ \emph{AI}, section \emph{OpenAI-compatible}: server, key,
-				      extra models, connection check
-			\end{itemize}
-			\textbf{Servers}
-			\begin{itemize}
-				\item OpenAI, Mistral, OpenRouter: choose them by name
-				\item LM Studio, vLLM, Ollama's \SMCode{/v1} or another: choose \emph{Other} and type its
-				      \emph{Base URL}
+				\item You already pay for OpenAI, Mistral or OpenRouter and want to use that account
+				\item Your institution runs its own AI server, or prescribes a provider
+				\item You want to try other models: OpenRouter reaches hundreds through one key
+				\item You run models yourself in LM Studio, vLLM or a similar server
 			\end{itemize}
 		\end{column}
 		\begin{column}{0.47\linewidth}
 			\shrinklists{1}
-			\textbf{What leaves your computer}
+			\textbf{Good to know}
 			\begin{itemize}
-				\item Your slides and prompts go to the server you choose, and on to any provider it routes them to
-				\item Keys stay in the system's keychain (or a private file), one per server, never in a deck
+				\item Any server that speaks OpenAI's chat interface (\SMCode{/v1/chat/completions}) works
+				\item The provider bills your account per request, at its prices
+				\item Your slides and prompts go to that server, and on to any provider it passes them to
+				\item SlideMage counts it as cloud AI, even on your own computer: \emph{Local AI only} turns it off
 			\end{itemize}
-			\textbf{Cloud}: SlideMage counts this route as cloud AI, even for a server on your own computer, so
-			\emph{Local AI only} turns it off
 		\end{column}
 	\end{columns}
 \end{standardframe}
