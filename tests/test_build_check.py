@@ -20,6 +20,8 @@ homepage = "https://example.invalid/plugin"
 license = "GPL-3.0-or-later"
 needs = []
 network = []
+manual_block = "9z"
+manual_slides = ["9za-EN-Example"]
 ''', encoding="utf-8")
     for name, text in {
         "LICENSE": "Test license\n",
@@ -27,6 +29,8 @@ network = []
         "CHANGELOG.md": "v0.1.0 (2026-10-28, initial): Test plugin.\n\nNEW:\n- Test plugin.\n",
     }.items():
         (tmp_path / name).write_text(text, encoding="utf-8")
+    (tmp_path / "manual" / "slides").mkdir(parents=True)
+    (tmp_path / "manual" / "slides" / "9za-EN-Example-current.tex").write_text("% slide\n", encoding="utf-8")
     (tmp_path / "example").mkdir()
     (tmp_path / "example" / "__init__.py").write_text("def activate(host):\n    pass\n", encoding="utf-8")
     monkeypatch.setattr(build, "ROOT", tmp_path)

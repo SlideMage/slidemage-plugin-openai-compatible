@@ -1,0 +1,36 @@
+%% Included in decks: slidemage-manual
+%%
+
+% OpenAI-compatible plugin, manual slide 2 of 2 (2026-12-06): setting up a server, its key and the models.
+\setSlideVersion{1-0-0+}
+\begin{standardframe}{Setting up an OpenAI-compatible server}
+	\small
+	\begin{columns}[T,onlytextwidth]
+		\begin{column}{0.49\linewidth}
+			\shrinklists{1}
+			\textbf{In \emph{Settings} $\rightarrow$ \emph{AI}, section \emph{OpenAI-compatible}}
+			\begin{enumerate}
+				\item Choose the \emph{Server}; for \emph{Other}, type its \emph{Base URL}, e.g., LM Studio's
+				      \SMCode{http://localhost:1234/v1}
+				\item Paste the server's API key, then \emph{Save key}; a server on your own computer usually
+				      needs none
+				\item \emph{Check connection} says whether server and key work, and how many models it offers
+			\end{enumerate}
+			Each server keeps its own key: switching servers brings back that server's key; saving an empty
+			field clears only the current one
+		\end{column}
+		\begin{column}{0.47\linewidth}
+			\shrinklists{1}
+			\textbf{Choosing models}
+			\begin{itemize}
+				\item \emph{AI setup} (the {\footnotesize$\blacktriangledown$} beside the AI switch) chooses a
+				      model of the server per task
+				\item A model the server does not list: add its id under \emph{Extra model IDs}, separated by
+				      commas
+				\item OpenRouter starts with \SMCode{openrouter/auto}, which picks a model for each request
+			\end{itemize}
+			\textbf{Where to get a key}: \SMCode{platform.openai.com}, \SMCode{console.mistral.ai},
+			\SMCode{openrouter.ai/keys}
+		\end{column}
+	\end{columns}
+\end{standardframe}
