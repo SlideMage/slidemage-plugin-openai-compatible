@@ -2,7 +2,7 @@ id = "openai-compatible"
 name = "OpenAI-compatible"
 version = "0.9.1"
 api_version = 1
-requires_slidemage = ">=9.1"
+requires_slidemage = ">=1.0"
 summary = "OpenAI, Mistral, OpenRouter, LM Studio or any other OpenAI-compatible server: your key, your model."
 author = "Jürgen Fleiß, Stefan Palan"
 homepage = "https://github.com/SlideMage/slidemage-plugin-openai-compatible"
